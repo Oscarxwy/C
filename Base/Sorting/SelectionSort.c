@@ -41,3 +41,41 @@ int main()
     }
     return 0;
 }
+
+/*
+void selectionsort(int arr[], int len)
+{
+	if(arr == NULL || len < 2)
+		return ;
+	
+	int minindex = 0;
+
+	for(int i = 0; i < len; i++)
+	{
+		minindex = i;
+
+		for(int j = i; j < len; j++)
+			if(arr[i] > arr[j])
+				minindex = j;
+
+		swap(arr, i, minindex);
+	}
+}
+
+void selectionsort(int arr[], int len)
+{
+	if(arr != NULL && len >= 2)
+	{
+		for(int i = 0; i < len; i++)
+		{
+			int minindex = i;
+
+			for(int j = i; j < len; j++)
+				if(arr[i] > arr[j])
+					minindex = j;
+
+			swap(arr, i, minindex);
+		}
+	}
+}
+*/

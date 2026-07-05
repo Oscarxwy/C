@@ -39,3 +39,27 @@ int main()
     }
     return 0;
 }
+
+/*
+void bubblesort(int arr[], int len)
+{
+	if(arr == NULL || len < 2)
+		return ;
+
+	for(int i = 0; i < len; i++)
+		for(int j = 0; j < len - i - 1; j++)
+			if(arr[j] > arr[j + 1])
+				swap(arr, j, j + 1);
+}
+
+void bubblesort(int arr, int len)
+{
+	if(arr != NULL && len < 2)
+	{
+		for(int i = 0; i < len; i++)
+			for(int j = 0; j < len - i - 1; j++)
+				if(arr[j] > arr[j + 1])
+					swap(arr, j, j++);
+	}
+}
+*/
